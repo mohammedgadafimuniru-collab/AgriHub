@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriHub — Agric-Tech Solutions</title>
+    <link rel="stylesheet" href="london.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="#" class="logo-link" aria-label="AgriHub home">
+                <img src="./Images/logo.png" alt="AgriHub logo" class="logo">
+            </a>
+
+            <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-nav">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+
+            <nav class="main-nav" id="main-nav">
+                <ul class="nav-list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li class="nav-dropdown">
+                        <label for="project-select" class="sr-only">Project menu</label>
+                        <select id="project-select" name="project" class="nav-select">
+                            <option value="">Project</option>
+                            <option value="#gallery">Gallery</option>
+                            <option value="#gallery-details">Gallery Details</option>
+                        </select>
+                    </li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#pages">Pages</a></li>
+                    <li><a href="#contact">Contacts</a></li>
+                </ul>
+                <a href="#contact" class="btn btn-primary nav-cta">Get a Quote</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <p class="hero-tag">Smart Agriculture for a Sustainable Future</p>
+                <h1>Innovative Agric-Tech Solutions That Grow With You</h1>
+                <p class="hero-text">
+                    We combine modern technology with farming expertise to help communities
+                    increase yields, reduce waste, and build resilient food systems.
+                </p>
+                <div class="hero-actions">
+                    <a href="#services" class="btn btn-primary">Explore Services</a>
+                    <a href="#contact" class="btn btn-outline">Contact Us</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section about" id="about">
+            <div class="container about-grid">
+                <div class="about-image-wrap">
+                    <img src="./Images/hopin2.jfif" alt="AgriHub team at Hopin Academy event" loading="lazy">
+                </div>
+                <div class="about-content">
+                    <span class="section-label">About Us</span>
+                    <h2>Empowering Farmers Through Technology</h2>
+                    <p>
+                        AgriHub partners with innovators, educators, and local farmers to deliver
+                        practical tools — from precision monitoring to business development support —
+                        that make agriculture smarter and more profitable.
+                    </p>
+                    <ul class="about-features">
+                        <li>Data-driven crop management</li>
+                        <li>Training &amp; incubation programs</li>
+                        <li>Sustainable circular economy models</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section services" id="services">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">What We Offer</span>
+                    <h2>Our Core Services</h2>
+                    <p>End-to-end support for modern agricultural enterprises at every stage of growth.</p>
+                </div>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div class="service-icon">🌱</div>
+                        <h3>Smart Farming</h3>
+                        <p>IoT sensors, soil analytics, and automated irrigation for higher efficiency.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon">📊</div>
+                        <h3>Business Development</h3>
+                        <p>Consultancy and market access strategies to scale your agribusiness.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon">🔬</div>
+                        <h3>Research &amp; Training</h3>
+                        <p>Hands-on TVET programs and maker-space resources for the next generation.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon">♻️</div>
+                        <h3>Circular Economy</h3>
+                        <p>Turn agricultural waste into value through sustainable recycling models.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section gallery" id="gallery">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">Gallery</span>
+                    <h2>Our Work in Action</h2>
+                </div>
+                <div class="gallery-grid">
+                    <figure class="gallery-item">
+                        <img src="./Images/hopin1.jfif" alt="Hopin Academy 10 year anniversary" loading="lazy">
+                        <figcaption>10 Years of Impact</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="./Images/hopin4.jfif" alt="Hopin Academy branding" loading="lazy">
+                        <figcaption>Community Partnerships</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="./Images/Object.jpg" alt="Team member portrait" loading="lazy">
+                        <figcaption>Meet Our Team</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact" id="contact">
+            <div class="container contact-inner">
+                <div class="contact-text">
+                    <span class="section-label">Get in Touch</span>
+                    <h2>Ready to Transform Your Farm?</h2>
+                    <p>Reach out today for a free consultation and discover how AgriHub can help you grow.</p>
+                </div>
+                <a href="Contact.html" class="btn btn-primary btn-lg">Get a Quote</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <img src="./Images/logo.png" alt="AgriHub logo" class="footer-logo">
+            <p>&copy; 2026 AgriHub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const navToggle = document.querySelector('.nav-toggle');
+        const mainNav = document.querySelector('.main-nav');
+        const projectSelect = document.getElementById('project-select');
+
+        navToggle.addEventListener('click', () => {
+            const isOpen = mainNav.classList.toggle('is-open');
+            navToggle.classList.toggle('is-active', isOpen);
+            navToggle.setAttribute('aria-expanded', isOpen);
+            document.body.classList.toggle('nav-open', isOpen);
+        });
+
+        mainNav.querySelectorAll('a[href^="#"]').forEach((link) => {
+            link.addEventListener('click', () => {
+                mainNav.classList.remove('is-open');
+                navToggle.classList.remove('is-active');
+                navToggle.setAttribute('aria-expanded', 'false');
+                document.body.classList.remove('nav-open');
+            });
+        });
+
+        projectSelect.addEventListener('change', (event) => {
+            const target = event.target.value;
+            if (target) {
+                const section = document.querySelector(target);
+                if (section) section.scrollIntoView({ behavior: 'smooth' });
+                event.target.value = '';
+            }
+        });
+    </script>
+</body>
+</html>
